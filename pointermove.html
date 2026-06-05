@@ -14,7 +14,10 @@
 	        	z-index: 9999;
 	        	}
 	    </style>
-	    <script defer>
+	</head>
+	<body>
+	    <div id="tracker-box"></div>
+		<script>
 			const trackerBox = document.getElementById("tracker-box");
 			document.addEventListener('pointermove', (event) => {
 				trackerBox.innerHTML = `
@@ -23,8 +26,5 @@
 				`;
 			});
 	    </script>
-	</head>
-	<body>
-	    <div id="tracker-box"></div>
 	</body>
 </html>
